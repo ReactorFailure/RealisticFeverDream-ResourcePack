@@ -1,0 +1,10 @@
+{
+  "pack": {
+    "pack_format": 34,
+    "supported_formats": {
+      "min_inclusive": 15,
+      "max_inclusive": 55
+    },
+    "description": "§6For the love of god, please end my suffering"
+  }
+}
