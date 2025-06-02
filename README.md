@@ -1,5 +1,5 @@
 # Realistic Fever Dream
-A terribly made vanilla minecraft resource pack with full of shitposts. Also a way to make me practice the Git CLI.
+A terribly made vanilla minecraft resource pack with full of shitposts. This is a way for me to learn on how to make resource packs and the git CLI
 
 ## Compatibility
 - **`Sodium`** - The pack should be compatible to Sodium
@@ -22,3 +22,7 @@ A terribly made vanilla minecraft resource pack with full of shitposts. Also a w
     <summary>Images</summary>
     TODO
 </details>
+
+## Plans for the future
+- Make a custom menu screen for Forge, Fabric, and NeoForge(?)
+- Randomized textures and models(?) for the EMF and ETF mods
