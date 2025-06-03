@@ -2,3 +2,5 @@ menu1 - "Placin blocks and shit" music - https://www.youtube.com/watch?v=Xx4XBOg
 menu2 - Classic roblox horror music - https://www.youtube.com/watch?v=dBvlnyvgOnw
 menu3 - Mine Diamonds, Take on Me Minecraft parody - https://www.youtube.com/watch?v=dgha9S39Y6M
 menu4 - Jschlatt My Way reupload - https://www.youtube.com/watch?v=0uksSl1Teek
+
+note: all original Minecraft audio file names are just the 4 menu songs renamed to overwrite the Minecraft songs
