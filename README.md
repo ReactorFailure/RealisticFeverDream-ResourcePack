@@ -1,5 +1,8 @@
 # Realistic Fever Dream
-A terribly made vanilla minecraft resource pack with full of shitposts. This is a way for me to learn on how to make resource packs and the git CLI
+A terribly made vanilla minecraft resource pack with full of shitposts. This is a way for me to learn on how to make resource packs and the git CLI. I'm pretty sure this will break Minecraft's EULA.
+
+> [!CAUTION]
+> **THIS PACK PLAYS REALLY LOUD SOUNDS AND MAY GIVE SEIZURES
 
 ## Compatibility
 - **`Sodium`** - The pack should be compatible to Sodium
