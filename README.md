@@ -8,7 +8,7 @@ This pack is still in progress so feel free to make PRs or an Issue to improve i
 
 ## Compatibility
 | Type | Is supported? | Notes | Supported/Tested Versions |
-| :---: | :---: | :---: | :---: |
+| :---: | :---: | --- | --- |
 | Java Edition | ✅ | - | Tested on `1.20.1 - 1.21.5` |
 | Bedrock Edition | ❌ | - | - |
 | [Sodium](https://modrinth.com/mod/sodium) | ✅ | Should be compatible but I do plan on adding shaders which may not be compatible with the mod | - |
