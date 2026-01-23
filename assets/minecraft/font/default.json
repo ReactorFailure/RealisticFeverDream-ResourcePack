@@ -4,7 +4,7 @@
             "type": "bitmap",
             "file": "minecraft:font/pausetitle.png",
             "height": 64,
-            "ascent": 32,
+            "ascent": 16,
             "chars": [
                 "\uE000"
             ]

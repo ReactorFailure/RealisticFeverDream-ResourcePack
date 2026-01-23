@@ -1,5 +1,4 @@
 {
-
 	"music.menu": {
 		"sounds": [
 		  {
@@ -23,6 +22,22 @@
 		  }
 		]
 
-	}
-
+	},
+	"entity.player.hurt": {
+		"sounds": [
+		{
+			"name": "damage/hit1"
+		},
+		{
+			"name": "damage/hit2"
+		},
+		{
+			"name": "damage/hit3"
+		},
+		{
+			"name": "damage/hit4"
+		}
+		],
+		"subtitle": "Owwwwie"
+  }
 }
