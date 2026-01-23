@@ -1,6 +1,8 @@
 # Realistic Fever Dream
 A terribly made vanilla minecraft resource pack with full of shitposts. This is a way for me to learn on how to make resource packs and the git cli. I'm pretty sure this will break Minecraft's EULA.
 
+This pack is still in progress so feel free to make PRs or an Issue to improve it.
+
 > [!CAUTION]
 > **THIS PACK PLAYS REALLY LOUD SOUNDS AND MAY GIVE SEIZURES**
 
@@ -30,10 +32,5 @@ A terribly made vanilla minecraft resource pack with full of shitposts. This is 
 ## Gallery
 <details>
     <summary>Images</summary>
-    TODO
 </details>
-
-## Plans for the future
-- Make a custom menu screen for Forge, Fabric, and NeoForge(?)
-- Randomized textures and models(?) for [EMF](https://modrinth.com/mod/entity-model-features) and [ETF](https://modrinth.com/mod/entitytexturefeatures)
 - Bedrock support(?)
